@@ -56,7 +56,7 @@ class ItemsPageState extends State<ItemsPage> {
                 child: Row(
                   children: [
                     Text(
-                      '🛒 Tindahan ni Angel 🚀',
+                      '🛒 Tindahan ni Hanes 🛍️',
                       style: GoogleFonts.bebasNeue(
                         fontSize: 24,
                         fontWeight: FontWeight.bold,
